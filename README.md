@@ -13,6 +13,7 @@
 
 ***⌨️ MelGeek VIVA63 — 60% Compact Layout (64 Keys w/ Integrated 1.58" 325PPI OLED Touchscreen, Infinite Rotary Knob & One-Tap Switch Key). MelGeek x TTC Pro KOM HE Magnetic Switches. 8k Polling Rate (Wired USB-C). 16k Full & Per-Key Scan Rate (16,000Hz) w/ Multi-MCU Distributed Parallel Architecture. ~0.125ms Latency. 0.01mm RT Resolution. 0.1mm–3.4mm Actuation. 0.01mm–2.5mm Rapid Trigger. MagShield Anti-Interference Technology. High-Rigidity ABS + PC + Metal Chassis w/ 270° Ambient Lightbox (Lumi Deck). FR4 Plate. Silicone-Dampened Gasket Mount. 5-Layer Sound-Dampening Foam Padding. MCR Profile Double-Shot PBT Keycaps. South-Facing RGB. MelGeek HIVE 2.0 Web & PC Driver (w/ Adjustable Zero Dead Zone, Rappy Snappy, Snappy Tappy/SOCD, DKS, & Mod-Tap). (≈$199)***
 
+
 ***⌨️ GravaStar Mercury V60 Ultra — 60% Layout (61 Keys w/ Dedicated Arrow Key Layer). GravaStar UFO Magnetic Switches (N52H Magnets / 40gf). 8k Polling Rate (Wired). Dual-Chip Architecture (256k Full-Key / 2304k Per-Key Scan Rate). ~0.08ms Latency. 0.001mm RT resolution. 0.001mm–3.5mm actuation. Electroplated Obsidian Black Skeletal Full-Aluminum Chassis. Upgraded Top Mount. 5-Layer Acoustic Dampening (PORON, IXPE & Silicone). Multi-Zone RGB w/ 10-LED Spacebar. GravaStar Web Driver (w/ LKP, Snap Click, SOCD, & ADC Sampling). (≈$199–$229)***
 
 ***⌨️ Everglide SU66 Max — 60%/66% Layout (GH60 Compatible, Split Spacebar). Wukong / Alkaid / Yao Wang Magnetic Switches. 8k Polling Rate (Wired). 32k–256k Full-Key Scan Rate (Dual-Chip 600MHz MCU). ~0.06ms Latency. 0.001mm RT resolution. 0.01mm–3.4mm actuation. CNC Aluminum Case or GH60 PCB Kit. Carbon Fiber, FR4, or Aluminum Plate. Gasket Mount. 5-Layer Acoustic Padding. Dual RGB Lighting (174 LEDs total w/ 38 Underglow LEDs). Web Driver (w/ SOCD, DKS, & ADC Link). (≈$119–$169)***
@@ -56,6 +57,10 @@
 
 
 # ***🟥 SS Tier (cutting-edge performance + premium build)***
+
+***⌨️ Qwertykeys QK60 HE — 60% Compact Layout (61 Keys ANSI). Qwertykeys Pumpkin or Grey Crystal Linear Magnetic Switches (Hall Effect / 3.4mm Travel / 35gf Initial / 45gf Bottom-Out / 800Gs Magnetic Flux). 8k Polling Rate (Wired USB-C). In-House Triple-Chip Architecture (512MHz Master MCU + Dual 240MHz Auxiliary MCUs). ~0.06ms Latency. 0.001mm Full-Range RT Resolution. CNC-Machined 6063 Aluminum Chassis (220-Grit Anodized Finish w/ Mirror PVD Stainless Steel Weight / 5.5° Typing Angle / 1,123g Weight). Owlab Patented Leaf-Spring Gasket Mount. Aluminum Plate. 5-Layer Acoustic Dampening Kit (Plate Foam, PE Sheet, PET Sheet, Case Foam, & PET Bottom Film). Frosted Translucent PC Keycaps (w/ Metallic Accent Backspace). Per-Key RGB Backlight. Qwertykeys Web-Based Driver (w/ 3 Onboard Switchable Profiles, SOCD, DKS, Mod-Tap, & Toggle). (≈$143–$159)***
+
+***⌨️ ATK RS7 Turbo — 75% Layout (80 Keys ANSI). ATK Primordial or TTC Magneto Magnetic Switches (Hall Effect). 8k Polling Rate (Wired USB-C). 32k N-Key Scan Rate / 256k Extreme Scan Rate. ~0.28ms Latency. 0.01mm RT Precision (0.01mm–3.3mm Range). Semi-Aluminum Chassis (CNC Aluminum Top Case + ABS Bottom Shell). Aluminum Positioning Plate. Screw-In PCB Stabilizers. Frosted PC Cherry Profile Keycaps. South-Facing RGB LED. ATK HUB Web & PC Driver (w/ SOCD, DKS, MT, & Adjustable Zero Dead Zone). (≈$105–$130)***
 
 ***⌨️ AKKO 5075 V5 TMR — 75% Layout (82 Keys + Custom Rotary Knob). Kailh Aurora or Akko Prism Magnetic Switches (TMR - Tunnel Magnetoresistance Sensors). Tri-Mode Connectivity (Dual 8k Polling Rate Wired & 2.4GHz Wireless / 125Hz Bluetooth 5.0). 16k Full-Matrix Scan Rate (16,000Hz). ~0.125ms Latency. 0.005mm RT resolution. 0.10mm–3.40mm actuation. ABS Plastic Chassis. Aluminum Plate. Gasket Mount. Massive 10,000mAh Battery. Double-Shot PC+ABS Carbon Fiber Texture Side-Printed Cherry Keycaps. South-Facing ARGB Backlight (500Hz Refresh). Dual-Mode Hot-Swap PCB (Supports both TMR/HE Magnetic & 5-pin MX Mechanical Switches). Akko HUB & Web Driver (w/ Dynamic Keystrokes, Mod-Tap, SOCD, & Auto Calibration). (≈$109–$119)***
 
@@ -116,6 +121,8 @@
 **⌨️ Irok MG75 Max — 75% magnetic hall-effect, 0.125ms delay, 8000Hz polling, 256K single key scan rate, rapid trigger (RT) 0.005mm step 0.001mm, full CNC aluminum alloy build, hot-swap PCB, GTURBO algorithm, web/HUB driver software. (85–95$)***
 
 ***⌨️ SKYLOONG GK68HE — 65% wired layout. SKYLOONG/Gateron Jade Pro/TTC Maneto magnetic switches. 8000Hz polling rate. 8000Hz synchronized key scan rate (Pro version has 256KHz reporting). 0.125ms input latency. rapid trigger (0.01mm adjustable precision). adjustable actuation (0.1mm–4.0mm). ABS/Optional CNC Aluminum case. Plateless design. PBT keycaps. Web/Software driver (DKS/TGL/MT/SOCD support); elite speed and high precision with advanced competitive features. (≈$80–$160)***
+
+***⌨️ Keydous NJ81 MAX-CP TMR — 75% Compact Layout (80 Keys + Metal Rotary Knob & Customizable TFT-LCD Screen). Keydous Custom Magnetic Blue-White or Kailh Magnetic Silent/Pink Aurora Switches (TMR - Tunnel Magnetoresistance Sensors). Tri-Mode Connectivity (Dual 8k Polling Rate Wired & 2.4GHz Wireless / 125Hz Bluetooth). 32kHz Full-Matrix Scan Rate / 256kHz Sampling Rate. ~0.125ms Latency. 0.01mm RT Resolution. 0.1mm–3.3mm Actuation. ABS Plastic Chassis (Smoky or Solid Black w/ Metal Screen Bezel). Metal Plate. Silicone-Dampened Gasket Mount. Multi-Layer Acoustic Padding. 5,000mAh Battery (w/ Fast Charging Support). PBT Keycaps. South-Facing ARGB Backlight. Dual-Switch Hybrid TMR Hot-Swap PCB (Supports both Magnetic & 3/5-pin MX Mechanical Switches in mixed configurations). Keydous Web & PC Driver (w/ Zero Bottom Dead Zone, SNAP/SOCD, & DKS). (≈$120–$135)***
 
 ***⌨️ NuPhy WH80 — 80% magnetic hall-effect, 1.4ms wired latency (1.7ms wireless), 8000Hz polling (2.4G/wired), rapid trigger (0.005mm), hot-swap PCB, aluminum alloy case + gasket mount, PBT keycaps; premium wireless HE with high-profile switches. (230-250$)***
 
@@ -435,6 +442,8 @@
 
 
 # ***🟥 SS Tier (cutting-edge performance + best value)***
+
+***🖱️ G-Wolves HTS Plus Pro 8K — Symmetrical Claw-Grip Shape (Small-to-Medium / 117×61×40mm). PixArt PAW3955 Flagship Sensor (40k DPI / 750 IPS / 60G / Adjustable Virtual Sensor Center). Nordic 54L MCU. Dual 8k Polling Rate (Wired USB-C & 2.4GHz Wireless w/ Included 8K Receiver). ~28g Ultra-Light Weight. Hole-Free Single-Shell Construction w/ Internal Carbon Rod Reinforcement. TMR Magnetic Main Switches. 0.70mm 100% PTFE Skates. Ultra-Flexible Paracord Cable. G-Wolves Software (w/ Adjustable LOD 1.0mm/2.0mm & Virtual Sensor Position). (≈$159)***
 
 ***🖱️ ATK Dragonfly A9 Mini+ — Symmetrical Shape (Small/Medium). PixArt PAW3955 Master Sensor (40k–50k DPI / 850 IPS / 75G). Nordic nRF54L15 MCU. 8k Polling Rate (Wired/Wireless). ~39g Weight. ATK Custom Optical Switches (100M Clicks). TTC Gold Encoder. Solid ABS Shell with Nano Coating. 200mAh Battery. Web-Based ATK HUB (w/ Web Config). (≈$45–$55)***
 
