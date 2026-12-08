@@ -55,6 +55,8 @@
 
 ***⌨️ IQUNIX EC75 HE — 75% Layout (80 Keys). IQUNIX Diamond Pro Magnetic Switches (35gf Start / 50gf Bottom). 8k Polling Rate (Wired) / 16k Scan Rate. ~0.125ms Latency. 0.01mm RT resolution. 0.1mm–3.3mm actuation. CNC Anodized Aluminum Top Case & Polycarbonate Bottom. Aluminum Plate. Gasket Mount. 4-Layer Acoustic Foam (Poron, PET, & Silicone Base). Double-Shot PBT Keycaps. IQUNIX Web Driver (w/ SOCD, DKS, & RS). (≈$152–$179)***
 
+***⌨️ Flydigi FS68 — 68% Layout (68 Keys + Mode Dial). Flydigi Stabilized Multi-Hall Magnetic Switches (2 Hall Sensors/Key, 4 on WASD). 8k Polling & Scan Rate (Wired). ~0.125ms Latency. Pre-RT™ Predictive Release & 0.01mm RT Precision (0.1mm–3.3mm). Triple-Zone Thermal Compensation. Aviation-Grade Aluminum Top + PVC Bottom. Honeycomb Cushion & Multi-Layer Dampening. 5-Sided Frosted PC Keycaps. South-Facing ARGB. Flydigi Space Station Web & PC Driver (w/ SOCD, RS, DKS, MT, & TGL). (≈$129–$149)**
+
 
 # ***🟥 SS Tier (cutting-edge performance + premium build)***
 
@@ -371,6 +373,8 @@
 ***⌨️ MCHOSE Ace 68 GT — 65% Layout (68 Keys). Magnetic Switches (Mount Tai GT / Polaris). 16,000Hz (16k) Polling Rate (Wired). 0.06ms Latency (Claimed). 0.001mm RT resolution. 0.1mm–3.4mm actuation. Full CNC Aluminum Chassis. Carbon Fiber / Aluminum Plate. 5-Layer Acoustic Dampening. Dynamic RGB Light Bar. M HUB Web Driver (w/ SOCD & DKS). (≈$109–$149)***
 
 ***⌨️ MONSGEEK M1 V5 TMR — Layout: 75% Gasket-Mounted (82 Keys + Knob). Sensor: TMR (Tunneling Magnetoresistance). Polling Rate: Universal 8K (Wired & 2.4G Wireless). Internal Scan Rate: 32,000Hz (0.03ms - 0.05ms detection). RT Accuracy: 0.005mm – 2.00mm. Actuation Range: 0.1mm - 3.3mm. Hardware: Arm Cortex-M4 + 15 Dedicated Logic ICs. Case: 6063 CNC Aluminum (2.2kg). Battery: 8000mAh. Features: Snap Key (SOCD), Mod-Tap, TGL, Dynamic Keystroke, RT Stabilizer, Demagnetized Plate-mounted Stabilizers. (≈$140 – $170)*** 
+
+***⌨️ Flydigi FS68 — 68% Layout (68 Keys + Mode Dial). Flydigi Stabilized Multi-Hall Magnetic Switches (2 Hall Sensors/Key, 4 on WASD). 8k Polling & Scan Rate (Wired). ~0.125ms Latency. Pre-RT™ Predictive Release & 0.01mm RT Precision (0.1mm–3.3mm). Triple-Zone Thermal Compensation. Aviation-Grade Aluminum Top + PVC Bottom. Honeycomb Cushion & Multi-Layer Dampening. 5-Sided Frosted PC Keycaps. South-Facing ARGB. Flydigi Space Station Web & PC Driver (w/ SOCD, RS, DKS, MT, & TGL). (≈$129–$149)**
 
 ***⌨️ MCHOSE Ace 68 Turbo (GT) — 65% compact layout. Mount Tai magnetic hall-effect switches. 16000Hz polling rate (world's first). 0.06ms input latency. 256KHz scan rate. rapid trigger (0.001mm precision). full CNC aluminum case. dual-core MCU. SOCD/DKS/MT support; cutting-edge, fastest-tier wired competitive build. (≈$140)***
 
