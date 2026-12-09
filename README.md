@@ -595,6 +595,10 @@
 
 ***🖱️ WLmouse Beast G (Mini/Medium/Max) — Symmetrical Shape (Beast X Inspired). PixArt PAW3950HS Sensor (30k DPI / 750 IPS). Nordic 54L15 MCU. 8k Polling Rate (Wired & Wireless). ~35g (Mini) / ~38g (Medium) / ~41g (Max) Weight. Kailh Optical V2 Switches. TTC Silver Encoder. Solid Microcrystalline Composite Polymer Shell. 300mAh Battery. WLMouse Web Hub Driver. (≈$79–$89)***
 
+***🖱️ Scyrox V6 — Small/Medium symmetrical shape (119x61x40mm, pronounced center hump). ULTRALIGHT 40g Plastic Shell (Solid/No holes). Sensor: PixArt PAW3950 (up to 30000 DPI, 750 IPS). True 8000Hz Wireless Polling Rate (0.125ms latency) via included 8KHz Wireless Receiver. Switches: Omron Optical Switches. Connectivity: 2.4GHz Wireless & USB-C Wired. Battery: 250mAh (Very short battery life at 8KHz in "Competitive Mode"); a perfect mix of extreme speed, elite weight, and value for claw grip users. (≈$65 – $70)***
+
+***🖱️ Scyrox V8 — Symmetrical shape with a high back hump (118x63x38mm). ULTRALIGHT 36g Plastic Shell (Solid/No holes, Skin-Like Coating). Sensor: PixArt PAW3950 (up to 30000 DPI, 750 IPS). True 8000Hz Wireless Polling Rate (0.125ms latency) via included 8KHz Receiver. Switches: Omron Optical Switches. Connectivity: Dual-Mode (2.4GHz Wireless & USB-C Wired). Battery: 250mAh (Very short battery life at 8KHz); an elite performance mouse that delivers maximum speed and an unmatched weight-to-price ratio for claw grip users. (≈$70 – $80)***
+
 
 
 # **Mid-Range pick:** (100$-150$)
