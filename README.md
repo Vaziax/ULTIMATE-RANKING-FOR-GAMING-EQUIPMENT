@@ -55,7 +55,7 @@
 
 ***⌨️ IQUNIX EC75 HE — 75% Layout (80 Keys). IQUNIX Diamond Pro Magnetic Switches (35gf Start / 50gf Bottom). 8k Polling Rate (Wired) / 16k Scan Rate. ~0.125ms Latency. 0.01mm RT resolution. 0.1mm–3.3mm actuation. CNC Anodized Aluminum Top Case & Polycarbonate Bottom. Aluminum Plate. Gasket Mount. 4-Layer Acoustic Foam (Poron, PET, & Silicone Base). Double-Shot PBT Keycaps. IQUNIX Web Driver (w/ SOCD, DKS, & RS). (≈$152–$179)***
 
-***⌨️ Flydigi FS68 — 68% Layout (68 Keys + Mode Dial). Flydigi Stabilized Multi-Hall Magnetic Switches (2 Hall Sensors/Key, 4 on WASD). 8k Polling & Scan Rate (Wired). ~0.125ms Latency. Pre-RT™ Predictive Release & 0.01mm RT Precision (0.1mm–3.3mm). Triple-Zone Thermal Compensation. Aviation-Grade Aluminum Top + PVC Bottom. Honeycomb Cushion & Multi-Layer Dampening. 5-Sided Frosted PC Keycaps. South-Facing ARGB. Flydigi Space Station Web & PC Driver (w/ SOCD, RS, DKS, MT, & TGL). (≈$129–$149)**
+***⌨️ Flydigi FS68 — 68% Layout (68 Keys + Mode Dial). Flydigi Stabilized Multi-Hall Magnetic Switches (2 Hall Sensors/Key, 4 on WASD). 8k Polling & Scan Rate (Wired). ~0.125ms Latency. Pre-RT™ Predictive Release & 0.01mm RT Precision (0.1mm–3.3mm). Triple-Zone Thermal Compensation. Aviation-Grade Aluminum Top + PVC Bottom. Honeycomb Cushion & Multi-Layer Dampening. 5-Sided Frosted PC Keycaps. South-Facing ARGB. Flydigi Space Station Web & PC Driver (w/ SOCD, RS, DKS, MT, & TGL). (≈$129–$149)***
 
 
 # ***🟥 SS Tier (cutting-edge performance + premium build)***
